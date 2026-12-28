@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.glasna/mcp",
+  "title": "Glasna MCP",
+  "description": "Remote AI API in RUB: images, video, Suno music, TTS/STT, 3D, OCR, balance and cost estimate.",
+  "version": "1.0.0",
+  "websiteUrl": "https://business.glasna.ru/mcp",
+  "icons": [
+    {
+      "src": "https://business.glasna.ru/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/temalev/glasna-mcp",
+    "source": "github",
+    "id": "1515426045"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://business.glasna.ru/v1/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key (gl-...) from https://business.glasna.ru/cabinet",
+          "isRequired": true,
+          "isSecret": true,
+          "placeholder": "Bearer gl-..."
+        }
+      ]
+    }
+  ]
+}
