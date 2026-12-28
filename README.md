@@ -1,5 +1,7 @@
 # Glasna MCP Server
 
+[![Glasna MCP MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/ru.glasna/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ru.glasna/mcp)
+
 Remote **Streamable HTTP** [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **[Glasna Business API](https://business.glasna.ru/mcp)**.
 
 Connect AI agents and IDEs (Claude Code, Cursor, Windsurf, Cline, Roo Code, n8n) directly to **31 tools** for image generation & editing, video generation & dubbing, Suno / Lyria music, TTS/STT, 3D modeling & pipelines, OCR PDF parsing, balance checks, and free upfront RUB cost estimation — **no local Node.js/Python install required**, billed in Russian rubles without VPN.
